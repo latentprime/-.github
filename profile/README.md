@@ -32,6 +32,6 @@ cd sim
 潜空间具身智能(武汉)科技有限公司 ｜ Apache-2.0 ｜ 商业授权与合作：`lukan@lsei.cn` ｜ 安全问题请按 [SECURITY.md](https://github.com/latentprime/sim/blob/main/SECURITY.md) 私下报告。
 
 <p align="center">
-  <img src="profile/wechat-official.png" width="160" alt="潜元 LatentPrime 微信公众号"><br>
+  <img src="wechat-official.png" width="160" alt="潜元 LatentPrime 微信公众号"><br>
   <sub>扫码关注微信公众号，获取版本更新与技术动态</sub>
 </p>
